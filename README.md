@@ -1,8 +1,10 @@
 # EXP-2-Transfer-Characteristics-of-CE-Amplifier
 Aim:
 To determine the Transistor characteristics of CE amplifier using LTspice.
+
 Apparatus Required:
 LTspice Software
+
 Theory:
 
 A BJT is a three terminal, two-junction semiconductor device in which the conduction is due to both the charge carriers. Hence it is a bipolar device. BJT is classified into two types - NPN and PNP. A PNP transistor consists of two P type regions with a layer of N type in between, while in an NPN transistor a layer of P is sandwiched between two N type regions. The transistor consists of three terminals emitter, collector and base. The emitter layer is the source of the charge carriers and it is heavily doped with moderate cross-sectional area. The collector collects the charge carriers and hence moderate doping and large cross sectional area. The base region acts a path for the movement of the charge carriers. In order to reduce the recombination of holes and electrons, the base region is lightly doped and is of hollow cross sectional area. Normally the transistor operates with the EB junction forward biased.
